@@ -1,0 +1,6 @@
+{
+  "name": "Brook REAL ESTATE",
+  "description": "Luxury real estate platform with video property tours, AI property valuations, mortgage calculations, property comparisons, and instant tour booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
